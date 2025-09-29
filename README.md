@@ -6,7 +6,9 @@
 
 **Hasil Output**
 
-<img width="956" height="499" alt="image" src="https://github.com/user-attachments/assets/de6b7fad-a993-43d0-9d74-bafa87e0bff1" />
+<img width="1440" height="900" alt="Jepretan Layar 2025-09-29 pukul 11 05 49" src="https://github.com/user-attachments/assets/9b2239b4-3c33-477d-95b9-fae22f925bf7" />
+
+
 
 # Pertemuan 3 - Pemrograman Web
 
@@ -40,7 +42,7 @@ Class Selector → .button, .btn-primary
 Tag Selector → h1, nav, p
 
 **Penjelasan Code**
-```
+```python
 <!DOCTYPE html>
 <html lang="id">
 <head>
